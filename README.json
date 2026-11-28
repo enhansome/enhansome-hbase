@@ -493,11 +493,11 @@
                 "id": 20587599,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T22:20:18Z",
-                "open_issues": 467,
+                "last_commit": "2026-11-28T15:03:42Z",
+                "open_issues": 469,
                 "owner": "apache",
                 "repo": "flink",
-                "stars": 26502,
+                "stars": 26504,
                 "topics": [
                   "big-data",
                   "flink",
@@ -521,11 +521,11 @@
                 "id": 50904245,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T23:55:09Z",
-                "open_issues": 3731,
+                "last_commit": "2026-11-28T14:34:54Z",
+                "open_issues": 3738,
                 "owner": "apache",
                 "repo": "beam",
-                "stars": 8728,
+                "stars": 8730,
                 "topics": [
                   "batch",
                   "beam",
@@ -672,7 +672,7 @@
                 "language": "Scala",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T11:03:36Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "apache",
                 "repo": "hbase-connectors",
                 "stars": 247,
@@ -907,7 +907,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:29:12.975Z",
+    "last_updated": "2026-11-28T23:44:08.152Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome HBase projects and resources.",

@@ -112,14 +112,14 @@ A curated list of awesome HBase projects and resources.
 
 ### Integrations
 
-* [Flink](https://github.com/apache/flink/tree/master/flink-connectors/flink-connector-hbase-2.2) ⭐ 26,502 | 🐛 467 | 🌐 Java | 📅 2026-11-27 - Flink-HBase connector.
-* [Beam](https://github.com/apache/beam/tree/master/sdks/java/io/hbase) ⭐ 8,728 | 🐛 3,731 | 🌐 Java | 📅 2026-11-27 - Beam HBase integration.
+* [Flink](https://github.com/apache/flink/tree/master/flink-connectors/flink-connector-hbase-2.2) ⭐ 26,504 | 🐛 469 | 🌐 Java | 📅 2026-11-28 - Flink-HBase connector.
+* [Beam](https://github.com/apache/beam/tree/master/sdks/java/io/hbase) ⭐ 8,730 | 🐛 3,738 | 🌐 Java | 📅 2026-11-28 - Beam HBase integration.
 * [Storm](https://github.com/apache/storm/tree/master/external/storm-hbase) ⭐ 6,705 | 🐛 37 | 🌐 Java | 📅 2026-11-25 - Storm/Trident integration for HBase.
 * [Pig](https://github.com/apache/pig/tree/trunk/src/org/apache/pig/backend/hadoop/hbase) ⭐ 685 | 🐛 10 | 🌐 Java | 📅 2026-05-15 - Pig HBase integration.
 * [Giraph](https://github.com/apache/giraph/tree/trunk/giraph-hbase) ⚠️ Archived - Giraph input and output formats for HBase.
 * [Spark](https://github.com/hortonworks-spark/shc) ⭐ 545 | 🐛 164 | 🌐 Scala | 📅 2021-05-10 - Spark-HBase connector.
 * [Gearpump](https://github.com/apache/incubator-gearpump/tree/master/external/hbase) ⚠️ Archived - Gearpump integration for HBase.
-* [Kafka](https://github.com/apache/hbase-connectors/tree/master/kafka) ⭐ 247 | 🐛 12 | 🌐 Scala | 📅 2026-11-24 - HBase Kafka proxy.
+* [Kafka](https://github.com/apache/hbase-connectors/tree/master/kafka) ⭐ 247 | 🐛 13 | 🌐 Scala | 📅 2026-11-24 - HBase Kafka proxy.
 * [Presto](https://github.com/analysys/presto-hbase-connector) ⭐ 239 | 🐛 27 | 🌐 Java | 📅 2023-01-02 - Presto-HBase connector.
 * [Apex](https://github.com/apache/apex-malhar/tree/master/contrib/src/test/java/org/apache/apex/malhar/contrib/hbase) ⚠️ Archived - Apex-HBase connector.
 * [Crunch](https://github.com/apache/crunch/tree/master/crunch-hbase) ⚠️ Archived - HBase adapters for Crunch.
